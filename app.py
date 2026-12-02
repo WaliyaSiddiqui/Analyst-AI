@@ -996,11 +996,7 @@ def answer_question_without_api(question, data):
         "'Which age group has the most unique customers?', or 'How many duplicate rows are there?'"
     )
 
-
-# -----------------------------------------------------------------------------
 # 4. OPTIONAL QUESTION-ANSWERING FEATURE
-# -----------------------------------------------------------------------------
-
 
 def answer_data_question(question, data, api_key):
     """Translate a natural-language question into a validated, read-only query."""
@@ -1111,10 +1107,7 @@ Rules:
         if database_connection is not None:
             database_connection.close()
 
-
-# -----------------------------------------------------------------------------
 # 5. FILE UPLOAD AND DATA PREPARATION
-# -----------------------------------------------------------------------------
 
 with st.sidebar:
     st.markdown("<div class='aa-kicker'>ANALYST AI / WORKSPACE</div>", unsafe_allow_html=True)
@@ -1234,9 +1227,7 @@ st.success(
     f"Workspace ready  ·  **{source_label}**  ·  {len(original_data):,} rows  ·  {len(original_data.columns):,} columns"
 )
 
-# -----------------------------------------------------------------------------
 # 6. THE SIX WORKSPACE SECTIONS
-# -----------------------------------------------------------------------------
 
 workspace_tabs = st.tabs(
     [
