@@ -11,6 +11,10 @@ Clean Data: inspect data-quality issues and apply selected cleaning steps to a w
 Ask Your Data: local common-question mode without an API key; optional OpenAI-assisted SQL mode.
 Download: export the working dataset as CSV or Excel.
 
+ 🚀 Live Demo
+
+Try Analyst AI here: [**Open Analyst AI**](https://analyst-ai-57qnnx6nmpzfv7iraztam7.streamlit.app/)
+or
 Run locally
 
 ```bash
